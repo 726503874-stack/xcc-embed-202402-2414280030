@@ -1,4 +1,0 @@
-../Core/Src/app.c:14:13:keys_task	6
-../Core/Src/app.c:30:6:HAL_TIM_PeriodElapsedCallback	3
-../Core/Src/app.c:36:6:App_Init	1
-../Core/Src/app.c:65:6:App_Task	4

@@ -1,3 +1,0 @@
-../Core/Src/seg7.c:8:6:Seg7_Init	32	static
-../Core/Src/seg7.c:28:6:Seg7_ShowTime	32	static,ignoring_inline_asm
-../Core/Src/seg7.c:38:6:Seg7_ScanIRQ	16	static

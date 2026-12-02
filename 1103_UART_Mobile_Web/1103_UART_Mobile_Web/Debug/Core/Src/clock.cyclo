@@ -1,6 +1,0 @@
-../Core/Src/clock.c:6:9:Clock_Valid	15
-../Core/Src/clock.c:18:6:Clock_Init	1
-../Core/Src/clock.c:25:6:Clock_Get	1
-../Core/Src/clock.c:33:6:Clock_Set	2
-../Core/Src/clock.c:42:6:Clock_Tick1s	4
-../Core/Src/clock.c:53:6:Clock_Adjust	4

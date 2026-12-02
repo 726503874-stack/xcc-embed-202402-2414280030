@@ -1,6 +1,0 @@
-../Core/Src/protocol.c:18:9:Protocol_SendLine	3
-../Core/Src/protocol.c:39:6:Protocol_Init	1
-../Core/Src/protocol.c:49:6:Protocol_UART_IRQHandler	8
-../Core/Src/protocol.c:78:9:Protocol_ParseByte	5
-../Core/Src/protocol.c:113:6:Protocol_Task	5
-../Core/Src/protocol.c:137:6:Protocol_ReportSensor	5

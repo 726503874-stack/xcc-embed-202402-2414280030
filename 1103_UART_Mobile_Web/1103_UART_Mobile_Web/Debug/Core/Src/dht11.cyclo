@@ -1,6 +1,0 @@
-../Core/Src/dht11.c:10:13:idle_output	1
-../Core/Src/dht11.c:21:6:DHT11_Init	1
-../Core/Src/dht11.c:33:9:DHT11_Capturing	1
-../Core/Src/dht11.c:35:6:DHT11_EdgeIRQ	6
-../Core/Src/dht11.c:57:9:DHT11_Decode	9
-../Core/Src/dht11.c:73:6:DHT11_Task	14

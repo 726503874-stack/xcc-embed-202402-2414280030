@@ -1,6 +1,0 @@
-../Core/Src/protocol.c:18:9:Protocol_SendLine	32	static,ignoring_inline_asm
-../Core/Src/protocol.c:39:6:Protocol_Init	48	static
-../Core/Src/protocol.c:49:6:Protocol_UART_IRQHandler	16	static,ignoring_inline_asm
-../Core/Src/protocol.c:78:9:Protocol_ParseByte	144	static,ignoring_inline_asm
-../Core/Src/protocol.c:113:6:Protocol_Task	56	static,ignoring_inline_asm
-../Core/Src/protocol.c:137:6:Protocol_ReportSensor	232	static
