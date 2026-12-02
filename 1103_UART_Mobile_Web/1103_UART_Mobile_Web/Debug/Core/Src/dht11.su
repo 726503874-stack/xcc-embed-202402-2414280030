@@ -1,0 +1,6 @@
+../Core/Src/dht11.c:10:13:idle_output	32	static
+../Core/Src/dht11.c:21:6:DHT11_Init	40	static
+../Core/Src/dht11.c:33:9:DHT11_Capturing	4	static
+../Core/Src/dht11.c:35:6:DHT11_EdgeIRQ	16	static,ignoring_inline_asm
+../Core/Src/dht11.c:57:9:DHT11_Decode	40	static
+../Core/Src/dht11.c:73:6:DHT11_Task	72	static,ignoring_inline_asm
