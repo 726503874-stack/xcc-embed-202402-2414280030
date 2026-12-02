@@ -1,0 +1,13 @@
+CMSIS-DAP configuration verification 2026-12-01
+Physical device: USB VID_C251 PID_F001; bridge COM11.
+OpenOCD 0.12.0+dev (CubeIDE 2.2.0 bundled), SWD 1000 kHz.
+SWD DPIDR: 0x2ba01477
+Cortex-M4 examination: success
+System software reset / halt: success
+GDB endpoint: 127.0.0.1:3333
+GDB connected to Reset_Handler at ../Core/Startup/startup_stm32f407zetx.s:61
+PC: 0x08002748; SP: 0x20020000
+Hardware breakpoint main: 0x08001ccc, ../Core/Src/main.c:78
+CPU resumed, GDB detached, OpenOCD exited cleanly.
+No firmware flashing performed in this verification.
+New standalone launch entries use cmsis-dap-fixed.cfg and software reset.

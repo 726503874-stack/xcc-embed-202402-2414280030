@@ -1,0 +1,6 @@
+../Core/Src/clock.c:6:9:Clock_Valid	24	static
+../Core/Src/clock.c:18:6:Clock_Init	4	static
+../Core/Src/clock.c:25:6:Clock_Get	32	static,ignoring_inline_asm
+../Core/Src/clock.c:33:6:Clock_Set	32	static,ignoring_inline_asm
+../Core/Src/clock.c:42:6:Clock_Tick1s	4	static
+../Core/Src/clock.c:53:6:Clock_Adjust	32	static,ignoring_inline_asm

@@ -1,0 +1,3 @@
+../Core/Src/seg7.c:8:6:Seg7_Init	1
+../Core/Src/seg7.c:28:6:Seg7_ShowTime	1
+../Core/Src/seg7.c:38:6:Seg7_ScanIRQ	4
