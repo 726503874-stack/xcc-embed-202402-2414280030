@@ -1,0 +1,6 @@
+PASS 2s: boot hold, press/release debounce, bounce, long hold, mode cycle, blink, both full ramps, missed sampling, tick wraparound, effect catch-up
+PASS 4s: boot hold, press/release debounce, bounce, long hold, mode cycle, blink, both full ramps, missed sampling, tick wraparound, effect catch-up
+PASS fixed_0: fixed CCR held for 10s despite key events
+PASS fixed_200: fixed CCR held for 10s despite key events
+PASS fixed_400: fixed CCR held for 10s despite key events
+PASS fixed_800: fixed CCR held for 10s despite key events
